@@ -11,16 +11,14 @@
   <h3 align="center">Hands-On Learning PINNs</h3>
 
   <p align="center">
-    Companion repository to the research paper
+    Companion repository to our research paper
     <br />
-    <a href="https://www.tandfonline.com/doi/full/10.1080/0020739X.2025.2589230"><strong>Read the Paper</strong></a>
+    <a href="https://www.tandfonline.com/doi/full/10.1080/0020739X.2025.2589230"><strong>Paper</strong></a>
     &middot;
-    <a href="https://drive.google.com/drive/u/0/folders/1gkUCSIgFkiShdqN9Ebr-ysLfgewSadk5"><strong>Open in Google Colab</strong></a>
-    <br />
-    <br />
-    <a href="https://github.com/cdenq/">GitHub Home</a>
+    <a href="https://drive.google.com/drive/u/0/folders/1gkUCSIgFkiShdqN9Ebr-ysLfgewSadk5"><strong>Codebase</strong></a>
     &middot;
     <a href="https://github.com/cdenq/hands-on-learning-pinns/issues">Report Bug</a>
+    <br />
   </p>
 
   ![License](https://img.shields.io/badge/License-MIT-blue.svg)
@@ -102,11 +100,5 @@ Full acknowledgments and citations are provided in the [published paper](https:/
 ## License
 
 Distributed under the MIT License. See [LICENSE](LICENSE) for more information.
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
-## Contact
-
-To directly message me or set up a time to chat virtually, see my [contact page](https://github.com/cdenq#contact).
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
